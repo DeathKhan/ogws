@@ -1364,7 +1364,7 @@ config.libs = [
         "cflags": cflags_rp_pch,
         "progress_category": "utility",  # str | List[str]
         "objects": [
-            Object(NonMatching, "Pack/RPUtility/RPUtlDohMath.cpp"),
+            Object(MatchingFor(RSPE01_01), "Pack/RPUtility/RPUtlDohMath.cpp"),
             Object(NonMatching, "Pack/RPUtility/RPUtlRigid.cpp"),
             Object(NonMatching, "Pack/RPUtility/RPUtlAccAnalyzer.cpp"),
             Object(NonMatching, "Pack/RPUtility/RPUtlKCol.cpp"),
@@ -1375,7 +1375,7 @@ config.libs = [
             Object(NonMatching, "Pack/RPUtility/RPUtlMath.cpp"),
             Object(NonMatching, "Pack/RPUtility/RPUtlModel.cpp"),
             Object(NonMatching, "Pack/RPUtility/RPUtlViewClipper.cpp"),
-            Object(NonMatching, "Pack/RPUtility/RPUtlRandom.cpp"),
+            Object(MatchingFor(RSPE01_01), "Pack/RPUtility/RPUtlRandom.cpp"),
             Object(NonMatching, "Pack/RPUtility/RPUtlMtx.cpp"),
             Object(NonMatching, "Pack/RPUtility/RPUtlVec.cpp"),
             Object(NonMatching, "Pack/RPUtility/RPUtlMapData.cpp"),
