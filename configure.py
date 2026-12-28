@@ -1384,7 +1384,7 @@ config.libs = [
             Object(NonMatching, "Pack/RPUtility/RPUtlDohCollision.cpp"),
             Object(NonMatching, "Pack/RPUtility/RPUtlDohRigidBody.cpp"),
             Object(NonMatching, "Pack/RPUtility/RPUtlKokeshi.cpp"),
-            Object(NonMatching, "Pack/RPUtility/RPUtlResourceManager.cpp"),
+            Object(MatchingFor(RSPE01_01), "Pack/RPUtility/RPUtlResourceManager.cpp"),
             Object(NonMatching, "Pack/RPUtility/RPUtlModelSimpleBase.cpp"),
             Object(NonMatching, "Pack/RPUtility/RPUtlDohGraphSun.cpp"),
             Object(NonMatching, "Pack/RPUtility/RPUtlDohObjBase.cpp"),
